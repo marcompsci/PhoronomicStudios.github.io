@@ -3,50 +3,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Omari Bell — Phoronomic Studios</title>
-    <meta name="description" content="Omari Bell is an independent engineer and the founder of Phoronomic Studios, a San Francisco software studio building accessible, human-centered tools." />
+    <title>Phoronomic Studios — Omari Bell</title>
+    <meta name="description" content="Phoronomic Studios is Omari Bell’s San Francisco studio for websites, apps and games, content creation and AI workshops — and the parent of Phora Solutions and P99 Training." />
     <meta name="theme-color" content="#17170F" />
     <link rel="canonical" href="https://phoronomicstudios.com/" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Phoronomic Studios" />
-    <meta property="og:title" content="Omari Bell — Phoronomic Studios" />
-    <meta property="og:description" content="Accessible, human-centered software from an independent studio in San Francisco." />
+    <meta property="og:title" content="Phoronomic Studios — Omari Bell" />
+    <meta property="og:description" content="Phoronomic Studios is Omari Bell’s San Francisco studio for websites, apps and games, content creation and AI workshops — and the parent of Phora Solutions and P99 Training." />
     <meta property="og:url" content="https://phoronomicstudios.com/" />
     <meta name="twitter:card" content="summary" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Chivo:wght@400;500;600&family=Chivo+Mono:wght@500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Chivo:wght@400;500;600;700&amp;family=Chivo+Mono:wght@500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Omari Bell",
-        "jobTitle": "Founder & Engineer",
-        "worksFor": { "@type": "Organization", "name": "Phoronomic Studios", "url": "https://phoronomicstudios.com/" },
+        "@type": "Organization",
+        "name": "Phoronomic Studios",
+        "url": "https://phoronomicstudios.com/",
         "email": "mailto:hello@phoronomicstudios.com",
+        "founder": { "@type": "Person", "name": "Omari Bell", "sameAs": ["https://github.com/marcompsci"] },
         "address": { "@type": "PostalAddress", "addressLocality": "San Francisco", "addressRegion": "CA" },
-        "sameAs": ["https://github.com/marcompsci"]
+        "subOrganization": [
+          { "@type": "Organization", "name": "Phora Solutions", "url": "https://phoronomicstudios.com/phora-solutions/" },
+          { "@type": "SportsOrganization", "name": "P99 Training", "url": "https://phoronomicstudios.com/p99-training/" }
+        ]
       }
     </script>
   </head>
-  <body>
+  <body class="theme-studios">
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="progress" id="progress" aria-hidden="true"></div>
 
     <header class="site-header">
+      <nav class="switcher" aria-label="Companies">
+        <ul>
+          <li><a class="sw-studios" href="/" aria-current="page"><span class="sw-dot" aria-hidden="true"></span><span>Phoronomic Studios<small>Make</small></span></a></li>
+          <li><a class="sw-solutions" href="/phora-solutions/"><span class="sw-dot" aria-hidden="true"></span><span>Phora Solutions<small>Fix</small></span></a></li>
+          <li><a class="sw-p99" href="/p99-training/"><span class="sw-dot" aria-hidden="true"></span><span>P99 Training<small>Move</small></span></a></li>
+        </ul>
+      </nav>
       <div class="inner">
-        <a class="wordmark" href="#top"><span class="dot" aria-hidden="true"></span>Omari Bell <small>Phoronomic Studios</small></a>
-        <nav class="site-nav" aria-label="Primary">
+        <a class="wordmark" href="#top"><span class="dot" aria-hidden="true"></span>Phoronomic Studios</a>
+        <nav class="site-nav" aria-label="On this page">
           <ul>
+            <li><a href="#companies">Companies</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#work">Work</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -57,14 +67,14 @@
       <!-- Hero -->
       <section class="hero block" id="top" aria-labelledby="hero-title">
         <div class="shell">
-          <p class="eyebrow reveal">Phoronomic Studios · San Francisco</p>
+          <p class="eyebrow reveal">Phoronomic Studios · San Francisco · Est. by Omari Bell</p>
           <div class="hero-grid">
             <div class="hero-copy">
               <h1 id="hero-title" class="reveal reveal-2">Tools for the<br /><em>way people move.</em></h1>
               <p class="lede reveal reveal-2">I’m Omari Bell, a self-taught engineer and founder building accessible, human-centered tools for the people technology often designs around.</p>
               <p class="reveal reveal-3">Twenty-seven years in Fresno, then one move north. Everything since has been Phoronomic Studios.</p>
               <div class="btnrow reveal reveal-3">
-                <a class="btn" href="#services">What do you need? <span aria-hidden="true">↓</span></a>
+                <a class="btn" href="#companies">Pick a company <span aria-hidden="true">↓</span></a>
                 <a class="btn btn-ghost" href="#work"><span class="avail-dot" aria-hidden="true"></span>See the work</a>
               </div>
             </div>
@@ -74,7 +84,7 @@
                 <div class="orbit"><i><b></b></i><i><b></b></i><i><b></b></i></div>
                 <p class="label"><b>●</b> Independent software studio</p>
                 <p class="plate-mark">PS/26<em>in motion.</em></p>
-                <p class="label">Web · iOS · Safari · AI tooling</p>
+                <p class="label">Make · Fix · Move</p>
               </div>
             </div>
           </div>
@@ -82,33 +92,23 @@
       </section>
 
       <!-- Marquee -->
-      <section class="marquee block hot" aria-label="Services at a glance">
-        <div class="marquee-track" id="marqueeTrack">
-          <p class="marquee-row"><span>Websites &amp; apps</span><i aria-hidden="true">✦</i><span>AI workshops</span><i aria-hidden="true">✦</i><span>In-home tech</span><i aria-hidden="true">✦</i><span>Coaching</span><i aria-hidden="true">✦</i><span>Content creation</span><i aria-hidden="true">✦</i><span>Strategy calls</span><i aria-hidden="true">✦</i></p>
-          <p class="marquee-row" aria-hidden="true"><span>Websites &amp; apps</span><i>✦</i><span>AI workshops</span><i>✦</i><span>In-home tech</span><i>✦</i><span>Coaching</span><i>✦</i><span>Content creation</span><i>✦</i><span>Strategy calls</span><i>✦</i></p>
+      <section class="marquee block hot" aria-label="What the three companies do">
+        <div class="marquee-track">
+          <p class="marquee-row"><span>Phoronomic Studios</span><i aria-hidden="true">✦</i><span>Websites &amp; apps</span><i aria-hidden="true">✦</i><span>Games</span><i aria-hidden="true">✦</i><span>Content</span><i aria-hidden="true">✦</i><span>AI workshops</span><i aria-hidden="true">✦</i><span>Phora Solutions</span><i aria-hidden="true">✦</i><span>In-home tech</span><i aria-hidden="true">✦</i><span>Strategy calls</span><i aria-hidden="true">✦</i><span>P99 Training</span><i aria-hidden="true">✦</i><span>Coaching on the 99</span><i aria-hidden="true">✦</i></p>
+          <p class="marquee-row" aria-hidden="true"><span>Phoronomic Studios</span><i>✦</i><span>Websites &amp; apps</span><i>✦</i><span>Games</span><i>✦</i><span>Content</span><i>✦</i><span>AI workshops</span><i>✦</i><span>Phora Solutions</span><i>✦</i><span>In-home tech</span><i>✦</i><span>Strategy calls</span><i>✦</i><span>P99 Training</span><i>✦</i><span>Coaching on the 99</span><i>✦</i></p>
         </div>
         <button class="marquee-toggle" type="button" id="marqueeToggle" aria-pressed="false">Pause<span class="visually-hidden"> scrolling ticker</span></button>
       </section>
 
-      <!-- At a glance -->
-      <section class="block dark" aria-label="At a glance">
-        <ul class="stats shell">
-          <li><b>07</b><span class="label">Projects in motion</span></li>
-          <li><b>03</b><span class="label">Platforms: web, iOS, Safari</span></li>
-          <li><b>05</b><span class="label">Languages spoken</span></li>
-          <li><b>06</b><span class="label">Years making content</span></li>
-        </ul>
-      </section>
-
-      <!-- Services + picker -->
-      <section class="services block section" id="services" aria-labelledby="services-title">
+      <!-- Companies -->
+      <section class="family block" id="companies" aria-labelledby="companies-title">
         <div class="shell">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">02 / Services</p>
-              <h2 id="services-title" class="big">Five lines <em>of work.</em></h2>
+              <p class="eyebrow">01 / The companies</p>
+              <h2 id="companies-title" class="big">One founder. <em>Three doors.</em></h2>
             </div>
-            <p>Every one of these is me rather than a dispatch queue. The person who picks up is the person who shows up.</p>
+            <p>Phoronomic Studios is the parent. Each company does one kind of work, has its own prices and its own page. Walk through the one you need.</p>
           </div>
 
           <div class="picker" role="group" aria-labelledby="picker-label">
@@ -116,15 +116,81 @@
             <div class="picker-chips">
               <button type="button" class="chip" data-pick="web" aria-pressed="false">A website or app</button>
               <button type="button" class="chip" data-pick="ai" aria-pressed="false">AI training for my team</button>
-              <button type="button" class="chip" data-pick="tech" aria-pressed="false">Tech fixed at home</button>
-              <button type="button" class="chip" data-pick="coach" aria-pressed="false">A coach</button>
               <button type="button" class="chip" data-pick="content" aria-pressed="false">Content made</button>
+              <button type="button" class="chip" data-pick="tech" aria-pressed="false">Tech fixed at home</button>
               <button type="button" class="chip" data-pick="call" aria-pressed="false">Just advice</button>
+              <button type="button" class="chip" data-pick="coach" aria-pressed="false">A coach</button>
             </div>
-            <p class="picker-answer" id="pickerAnswer" aria-live="polite">Pick one and I’ll point you to the right place.</p>
+            <p class="picker-answer" id="pickerAnswer" aria-live="polite">Pick one and I’ll point you through the right door.</p>
           </div>
 
-          <ul class="svc-grid">
+          <ul class="doors">
+            <li class="door door-studios" data-door="studios">
+              <p class="label">Company 01 · The parent</p>
+              <span class="here-tag">You’re here</span>
+              <div class="door-art" aria-hidden="true"><span class="ring"></span><span class="art-ps">PS<em>/26</em></span></div>
+              <h3>Phoronomic Studios</h3>
+              <p class="verb">We make.</p>
+              <ul>
+                <li>Websites &amp; apps from $1,000</li>
+                <li>Mobile games and apps of our own</li>
+                <li>Content creation, per project</li>
+                <li>AI workshops from $250</li>
+              </ul>
+              <a class="door-link" href="#services">See studio services <span aria-hidden="true">↓</span></a>
+            </li>
+            <li class="door door-solutions" data-door="solutions">
+              <p class="label">Company 02 · Operating</p>
+              <div class="door-art" aria-hidden="true"><div class="art-sol"><b>PHORA<i>_</i></b></div></div>
+              <h3>Phora Solutions</h3>
+              <p class="verb">We fix.</p>
+              <ul>
+                <li>In-home tech across the Bay Area</li>
+                <li>TV mounting from $100 vs. Geek Squad’s $249.99</li>
+                <li>Monthly and on-call plans</li>
+                <li>Strategy calls from $200</li>
+              </ul>
+              <a class="door-link" href="/phora-solutions/">Enter Phora Solutions <span aria-hidden="true">→</span></a>
+            </li>
+            <li class="door door-p99" data-door="p99">
+              <p class="label">Company 03 · Operating</p>
+              <div class="door-art" aria-hidden="true"><svg class="shield" viewBox="0 0 200 220" aria-hidden="true"><path class="sh-body" d="M20 30 Q20 12 38 12 H162 Q180 12 180 30 V120 Q180 176 100 210 Q20 176 20 120 Z"/><text class="sh-top" x="100" y="46" text-anchor="middle">P99 · TRAINING</text><text class="sh-text" x="100" y="150" text-anchor="middle">99</text></svg></div>
+              <h3>P99 Training</h3>
+              <p class="verb">We move.</p>
+              <ul>
+                <li>Personal training, soccer &amp; skateboarding</li>
+                <li>Sessions from $65, programs from $225/mo</li>
+                <li>Price comparisons for every sport</li>
+                <li>Bay Area to the Central Valley</li>
+              </ul>
+              <a class="door-link" href="/p99-training/">Enter P99 Training <span aria-hidden="true">→</span></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- At a glance -->
+      <section class="block dark" aria-label="At a glance">
+        <ul class="stats shell">
+          <li><b>03</b><span class="label">Companies, one founder</span></li>
+          <li><b>07</b><span class="label">Games &amp; apps in motion</span></li>
+          <li><b>05</b><span class="label">Languages spoken</span></li>
+          <li><b>06</b><span class="label">Years making content</span></li>
+        </ul>
+      </section>
+
+      <!-- Services -->
+      <section class="services block section" id="services" aria-labelledby="services-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">02 / Studio services</p>
+              <h2 id="services-title" class="big">What the studio <em>makes.</em></h2>
+            </div>
+            <p>Four lines of work under Phoronomic Studios. Tech help lives at <a class="inline-link" href="/phora-solutions/">Phora Solutions</a>; coaching lives at <a class="inline-link" href="/p99-training/">P99 Training</a>.</p>
+          </div>
+
+          <ul class="svc-grid studio">
             <li class="svc" id="svc-web" data-svc="web">
               <span class="svc-num" aria-hidden="true">01</span>
               <h3>Websites &amp; apps</h3>
@@ -133,9 +199,9 @@
               <ul class="ticks">
                 <li>Design and build, mobile-first</li>
                 <li>Care plan: $200/mo for 4 months, then $150/mo</li>
-                <li>Apps: iOS, web, and AI tooling — quoted per project</li>
+                <li>Custom apps and AI tooling: quoted per project</li>
               </ul>
-              <a class="svc-cta" href="#contact" data-topic="A website or app">Ask about a build <span aria-hidden="true">→</span></a>
+              <a class="svc-cta" href="#web-prices">See the breakdown <span aria-hidden="true">↓</span></a>
             </li>
             <li class="svc" id="svc-ai" data-svc="ai">
               <span class="svc-num" aria-hidden="true">02</span>
@@ -143,33 +209,14 @@
               <p class="svc-price"><small class="label">From</small>$250</p>
               <p>Hands-on AI training for small businesses, teams, schools and educators. A working session that ends with workflows your people can run on Monday, and written rules for what data goes near which tool.</p>
               <ul class="ticks">
-                <li>Educator day $250 · Online course $500</li>
-                <li>Small business on-site day $5,000</li>
+                <li>Eight formats, from one educator to a corporate team</li>
+                <li>Intake questionnaire, live exercises, templates you keep</li>
                 <li>Middle school &amp; kids: free, sponsor-funded</li>
               </ul>
-              <a class="svc-cta" href="#contact" data-topic="An AI workshop">Plan a workshop <span aria-hidden="true">→</span></a>
-            </li>
-            <li class="svc" id="svc-tech" data-svc="tech">
-              <span class="svc-num" aria-hidden="true">03</span>
-              <h3>In-home tech</h3>
-              <p class="svc-price"><small class="label">TV mount from</small>$100</p>
-              <p>Two years inside Geek Squad, then out on my own to do it faster and for less. Mobile help across the Bay Area, 8am to 8pm. You describe the setup, I build it, then I teach you to run it.</p>
-              <div class="h2h" aria-label="TV mounting, 65 inches and under: Geek Squad $249.99, Omari $100">
-                <div class="h2h-row"><span class="label">Geek Squad</span><span class="h2h-bar gs" style="--w:100%"></span><b>$249.99</b></div>
-                <div class="h2h-row"><span class="label">Omari</span><span class="h2h-bar me" style="--w:40%"></span><b>$100</b></div>
-                <p class="label h2h-cap">TV mounting &amp; setup · 65″ and under</p>
-              </div>
-              <a class="svc-cta" href="#contact" data-topic="In-home tech help">Book a visit <span aria-hidden="true">→</span></a>
-            </li>
-            <li class="svc" id="svc-coach" data-svc="coach">
-              <span class="svc-num" aria-hidden="true">04</span>
-              <h3>Coaching</h3>
-              <p class="svc-price"><small class="label">From</small>$225<small class="label">/mo</small></p>
-              <p>Fitness, skateboarding and soccer on one four-step ladder. Mix disciplines in one plan — strength for a parent and skate lessons for a kid is one tier and one calendar.</p>
-              <a class="svc-cta" href="#ladder">See the ladder <span aria-hidden="true">↓</span></a>
+              <a class="svc-cta" href="#ai-prices">See all eight prices <span aria-hidden="true">↓</span></a>
             </li>
             <li class="svc" id="svc-content" data-svc="content">
-              <span class="svc-num" aria-hidden="true">05</span>
+              <span class="svc-num" aria-hidden="true">03</span>
               <h3>Content creation</h3>
               <p class="svc-price"><small class="label">Priced</small>Per project</p>
               <p>Six years making things for the internet in three lanes I live in: skateboarding, fitness and AI. Short-form for Instagram, TikTok and Shorts; long-form when the story needs room.</p>
@@ -180,101 +227,116 @@
               </ul>
               <a class="svc-cta" href="#contact" data-topic="Content creation">Get a quote <span aria-hidden="true">→</span></a>
             </li>
+            <li class="svc" id="svc-apps" data-svc="apps">
+              <span class="svc-num" aria-hidden="true">04</span>
+              <h3>Games &amp; apps</h3>
+              <p class="svc-price"><small class="label">In the studio</small>07 builds</p>
+              <p>The studio ships its own products too: a skate game, a skate-spot app, accessibility tools for Safari and iOS, a sky guide and a learning platform. The same hands that would build yours.</p>
+              <ul class="ticks">
+                <li>Swift, SwiftUI and SceneKit on iPhone and iPad</li>
+                <li>Web experiences and browser extensions</li>
+                <li>Accessibility built in from the start</li>
+              </ul>
+              <a class="svc-cta" href="#work">See what’s in motion <span aria-hidden="true">↓</span></a>
+            </li>
           </ul>
         </div>
       </section>
 
-      <!-- Coaching ladder -->
-      <section class="ladder-band block dark section" id="ladder" aria-labelledby="ladder-title">
-        <div class="shell">
-          <p class="eyebrow">Coaching / The ladder</p>
-          <h2 id="ladder-title" class="big">Four steps, named after <em>motion.</em></h2>
-          <p class="prose ladder-lede">Position, velocity, acceleration and jerk are the first four derivatives of motion: where you are, how fast you’re changing, how fast that is changing, and how fast that is. Each step is $250 above the one below.</p>
-          <ol class="ladder">
-            <li style="--step:0">
-              <span class="label">Beginner</span>
-              <h3>Position</h3>
-              <p class="ladder-what">Where you are</p>
-              <svg class="curve" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 30 H116"/></svg>
-              <p class="ladder-price">$225<small>/mo</small></p>
-            </li>
-            <li style="--step:1">
-              <span class="label">Intermediate</span>
-              <h3>Velocity</h3>
-              <p class="ladder-what">You’re moving</p>
-              <svg class="curve" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 56 L116 4"/></svg>
-              <p class="ladder-price">$475<small>/mo</small></p>
-            </li>
-            <li style="--step:2">
-              <span class="label">Professional</span>
-              <h3>Acceleration</h3>
-              <p class="ladder-what">You’re gaining</p>
-              <svg class="curve" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 56 Q80 56 116 4"/></svg>
-              <p class="ladder-price">$725<small>/mo</small></p>
-            </li>
-            <li style="--step:3">
-              <span class="label">Mastery</span>
-              <h3>Jerk</h3>
-              <p class="ladder-what">You change gears at will</p>
-              <svg class="curve" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 56 C70 56 60 6 116 4"/></svg>
-              <p class="ladder-price">$975<small>/mo</small></p>
-            </li>
-          </ol>
-          <div class="btnrow"><a class="btn" href="#contact" data-topic="Coaching">Start at your step <span aria-hidden="true">→</span></a></div>
-        </div>
-      </section>
-
-      <!-- Strategy calls -->
-      <section class="calls block tint section" id="calls" aria-labelledby="calls-title">
+      <!-- Website pricing -->
+      <section class="web-prices block tint section" id="web-prices" aria-labelledby="web-title">
         <div class="shell">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">Strategy calls</p>
-              <h2 id="calls-title" class="big">Bring me <em>the problem.</em></h2>
+              <p class="eyebrow">03 / Website pricing</p>
+              <h2 id="web-title" class="big">$1,000 to <em>$5,000.</em></h2>
             </div>
-            <p>Sometimes you don’t need me on your field or in your living room. You need straight time with someone who has already built the thing you’re about to build.</p>
+            <p>No hourly meter and no discovery phase that bills you for a conversation. The number depends on one thing: how much of the site you want to touch.</p>
           </div>
-          <ul class="tiers">
-            <li><span class="label">Tier 01</span><h3>One call</h3><p class="tier-price">$200<small>60 min</small></p><ul class="ticks"><li>One problem, worked end to end</li><li>Recording, so you don’t take notes</li><li>Written summary the same day</li></ul></li>
-            <li><span class="label">Tier 02</span><h3>Call &amp; plan</h3><p class="tier-price">$300<small>90 min</small></p><ul class="ticks"><li>Everything in Tier 01</li><li>Written action plan: steps, order, deadlines</li><li>One round of follow-up by email</li></ul></li>
-            <li><span class="label">Tier 03</span><h3>Monthly</h3><p class="tier-price">$600<small>per month</small></p><ul class="ticks"><li>Two 60-minute calls a month</li><li>Messages answered in between</li><li>Same numbers tracked month to month</li></ul></li>
-            <li class="tier-hot"><span class="label">Tier 04 · Most call time</span><h3>Four-week sprint</h3><p class="tier-price">$800<small>four weeks</small></p><ul class="ticks"><li>Four 60-minute calls, one a week</li><li>Messages answered throughout</li><li>We build one piece together</li></ul></li>
-          </ul>
-          <div class="btnrow"><a class="btn" href="#contact" data-topic="A strategy call">Book a call <span aria-hidden="true">→</span></a></div>
+          <div class="range">
+            <div class="range-bar" aria-hidden="true"><span>You run it</span><span>→ → →</span><span>I run it</span></div>
+            <div class="range-ends">
+              <div><b>$1,000</b><span class="label">Built, launched, handed over. Yours to run.</span></div>
+              <div><b>$5,000</b><span class="label">Fully managed. You never open the back end.</span></div>
+            </div>
+          </div>
+          <div class="two-up">
+            <div>
+              <span class="label">The build · hands on → hands off</span>
+              <h3>Design &amp; build</h3>
+              <p class="big-price">$1,000<small>starting</small></p>
+              <ul class="ticks"><li>Design and build, mobile-first</li><li>Copy help if you need it</li><li>Launched, tested, handed over</li><li>Climbs with pages, custom features, e-commerce and how much running you hand to me</li></ul>
+            </div>
+            <div>
+              <span class="label">The care plan · I run it and guard it</span>
+              <h3>Care plan</h3>
+              <p class="big-price">$200<small>/mo · first 4 months</small></p>
+              <ul class="ticks"><li>Then $150 a month for as long as you want it</li><li>Hosting, updates, backups and security handled</li><li>Content changes made for you</li><li>Year one $2,000 · every year after $1,800 · cancel anytime</li></ul>
+            </div>
+          </div>
+          <h3 class="sub-h">Against the market</h3>
+          <div class="bands">
+            <div class="band-row">
+              <p class="who">California freelancer <b class="band-val">$800–$3,000</b><small>Five-page site</small></p>
+              <div class="band-track" aria-hidden="true"><span class="band-fill" style="--lo:800;--hi:3000;--max:40000"></span></div>
+            </div>
+            <div class="band-row us">
+              <p class="who">Phoronomic Studios <b class="band-val">$1,000–$5,000</b><small>Hands-on to fully managed</small></p>
+              <div class="band-track" aria-hidden="true"><span class="band-fill" style="--lo:1000;--hi:5000;--max:40000"></span></div>
+            </div>
+            <div class="band-row">
+              <p class="who">San Francisco small-business build <b class="band-val">$3,000–$10,000</b><small>Agency or studio</small></p>
+              <div class="band-track" aria-hidden="true"><span class="band-fill" style="--lo:3000;--hi:10000;--max:40000"></span></div>
+            </div>
+            <div class="band-row">
+              <p class="who">Full custom SF build <b class="band-val">$15,000–$40,000</b><small>Agency</small></p>
+              <div class="band-track" aria-hidden="true"><span class="band-fill" style="--lo:15000;--hi:40000;--max:40000"></span></div>
+            </div>
+            <div class="band-scale" aria-hidden="true"><span></span><div><span>$0</span><span>$10k</span><span>$20k</span><span>$30k</span><span>$40k</span></div></div>
+          </div>
+          <p class="src">The starting price sits at the bottom of the California freelance band, and the fully managed ceiling still sits in the lower half of the SF small-business band — and those quotes don’t include anyone running the site afterwards. Sources: 2026 California and San Francisco web design pricing guides.</p>
+          <div class="btnrow"><a class="btn" href="#contact" data-topic="A website or app">Ask about a build <span aria-hidden="true">→</span></a></div>
         </div>
       </section>
 
-      <!-- About -->
-      <section class="about block section" id="about" aria-labelledby="about-title">
+      <!-- AI pricing -->
+      <section class="ai-prices block dark section" id="ai-prices" aria-labelledby="ai-title">
         <div class="shell">
-          <p class="eyebrow">03 / What I’m working towards</p>
-          <h2 id="about-title" class="big">Software that meets people where they <em>actually are.</em></h2>
-          <div class="split">
-            <div class="copy">
-              <p class="lede">I build tools that help people see and act on their own motion — their habits, goals, learning, health, and daily life.</p>
-              <h3 class="sec">The field</h3>
-              <p>I’m a former Geek Squad Home Service Agent and Apple Product Specialist. I moved from Fresno to San Francisco to pursue a life in tech, build my own work, and create a better future for myself.</p>
-              <h3 class="sec">The focus</h3>
-              <p>At Phoronomic Studios, I’m especially interested in AI systems that remain legible and accountable — software that explains itself instead of asking for blind trust.</p>
-              <h3 class="sec">The constraint</h3>
-              <p>Accessibility isn’t a later release. Voice-first interaction, keyboard support, reduced motion, clear feedback, and privacy are build constraints from the start.</p>
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">04 / AI workshop pricing</p>
+              <h2 id="ai-title" class="big">Eight ways <em>to learn it.</em></h2>
             </div>
-            <dl class="rail">
-              <div><dt class="label">Hometown</dt><dd><b>Fresno, CA</b>Twenty-seven years</dd></div>
-              <div><dt class="label">Now</dt><dd><b>San Francisco</b>Where the studio runs</dd></div>
-              <div><dt class="label">Before this</dt><dd><b>Geek Squad &amp; Apple</b>Home service and product specialist work</dd></div>
-              <div><dt class="label">Reach me</dt><dd><a href="mailto:hello@phoronomicstudios.com">hello@phoronomicstudios.com</a></dd></div>
-            </dl>
+            <p>Every price is a starting point with a participant cap attached, because the cap is what protects the quality of the room.</p>
           </div>
-        </div>
-      </section>
-
-      <!-- Creed -->
-      <section class="creed block dark" aria-label="Studio principle">
-        <div class="shell">
-          <p class="eyebrow label"><span lang="el">φορά</span> · a carrying — <span lang="el">νόμος</span> · the law</p>
-          <blockquote>The Greeks gave motion a <b>law</b> before they could explain it. You don’t have to see the whole road to be carried down it. You have to <b>start.</b></blockquote>
-          <cite class="label">Omari — Phoronomic Studios</cite>
+          <div class="table-wrap">
+            <table class="ptable dark-table">
+              <caption class="visually-hidden">AI workshop formats, prices and market comparison</caption>
+              <thead><tr><th scope="col">Format</th><th scope="col">Who and how many</th><th scope="col">Studio price</th><th scope="col">Market</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Educator day</th><td>Live, per educator</td><td class="amt">$250</td><td class="mkt">From $2,995 for one-day AI for Educators in SF</td></tr>
+                <tr><th scope="row">Online course</th><td>Self-paced, per learner</td><td class="amt">$500</td><td class="mkt">SF short courses ~$299–$1,500</td></tr>
+                <tr><th scope="row">High-school workshop</th><td>One school day, student cap set in advance</td><td class="amt">$2,000</td><td class="mkt">Quoted privately; not publicly listed</td></tr>
+                <tr><th scope="row">Live online</th><td>Private, half or full day</td><td class="amt">$3,500</td><td class="mkt">—</td></tr>
+                <tr><th scope="row">School faculty</th><td>Half or full day, up to 25–30 staff</td><td class="amt">$4,000</td><td class="mkt">Quoted privately; not publicly listed</td></tr>
+                <tr><th scope="row">Small business</th><td>On-site full day, 15–20 people</td><td class="amt">$5,000</td><td class="mkt">Small-team days ~$2,500 for up to ten</td></tr>
+                <tr><th scope="row">Corporate</th><td>On-site full day, up to 25</td><td class="amt">$10,000</td><td class="mkt">Full-day corporate $6,000–$15,000</td></tr>
+                <tr><th scope="row">Middle school &amp; kids</th><td>Community access, limited slots</td><td class="amt">Free</td><td class="mkt">Sponsor-funded</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="two-up dark-two">
+            <div>
+              <span class="label">Every paid workshop includes</span>
+              <ul class="ticks"><li>An intake questionnaire before the day</li><li>Live exercises on non-sensitive sample data</li><li>Secure-use guardrails: approved tools, data boundaries, human review</li><li>Role-based prompt and workflow templates, take-home exercises and an action plan</li></ul>
+            </div>
+            <div>
+              <span class="label">How it gets measured</span>
+              <ul class="ticks"><li><b>Readiness:</b> confidence, tool access, understanding of data boundaries</li><li><b>Deployment:</b> validated workflows and templates each person leaves with</li><li><b>Impact:</b> time saved on recurring tasks, measured again at thirty days</li><li>I promise the method, not a percentage</li></ul>
+            </div>
+          </div>
+          <p class="src">Custom curriculum, policy and governance work, agent or MCP build-out, extra cohorts and travel are quoted on top. Market sources, accessed September 2026: Greenway Tech Education, Data Trainers, The Knowledge Academy, Career Centers San Francisco.</p>
+          <div class="btnrow"><a class="btn" href="#contact" data-topic="An AI workshop">Plan a workshop <span aria-hidden="true">→</span></a></div>
         </div>
       </section>
 
@@ -283,10 +345,10 @@
         <div class="shell">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">04 / Selected work</p>
-              <h2 id="work-title" class="big">In active <em>motion.</em></h2>
+              <p class="eyebrow">05 / Games &amp; apps</p>
+              <h2 id="work-title" class="big">Built in <em>the studio.</em></h2>
             </div>
-            <p>Applications, extensions, and experiments currently being built at Phoronomic Studios. Each links to its repository on GitHub.</p>
+            <p>The mobile games, apps and extensions I’m building myself. This is the same team that would build yours. Each links to its repository on GitHub.</p>
           </div>
 
           <ul class="project-list">
@@ -382,7 +444,7 @@
         <div class="shell">
           <div class="section-heading">
             <div>
-              <p class="eyebrow">05 / Capabilities</p>
+              <p class="eyebrow">06 / Capabilities</p>
               <h2 id="capabilities-title" class="big">How I <em>build.</em></h2>
             </div>
             <p>I build the product, the systems beneath it, and the accessible experience that makes it usable.</p>
@@ -396,10 +458,44 @@
         </div>
       </section>
 
+      <!-- About -->
+      <section class="about block section" id="about" aria-labelledby="about-title">
+        <div class="shell">
+          <p class="eyebrow">07 / About</p>
+          <h2 id="about-title" class="big">Software that meets people where they <em>actually are.</em></h2>
+          <div class="split">
+            <div class="copy">
+              <p class="lede">I build tools that help people see and act on their own motion — their habits, goals, learning, health, and daily life.</p>
+              <h3 class="sec">The field</h3>
+              <p>I’m a former Geek Squad Home Service Agent and Apple Product Specialist. I moved from Fresno to San Francisco to pursue a life in tech, build my own work, and create a better future for myself.</p>
+              <h3 class="sec">The focus</h3>
+              <p>At Phoronomic Studios, I’m especially interested in AI systems that remain legible and accountable — software that explains itself instead of asking for blind trust.</p>
+              <h3 class="sec">The constraint</h3>
+              <p>Accessibility isn’t a later release. Voice-first interaction, keyboard support, reduced motion, clear feedback, and privacy are build constraints from the start.</p>
+            </div>
+            <dl class="rail">
+              <div><dt class="label">Hometown</dt><dd><b>Fresno, CA</b>Twenty-seven years</dd></div>
+              <div><dt class="label">Now</dt><dd><b>San Francisco</b>Where the studio runs</dd></div>
+              <div><dt class="label">Before this</dt><dd><b>Geek Squad &amp; Apple</b>Home service and product specialist work</dd></div>
+              <div><dt class="label">Reach me</dt><dd><a href="mailto:hello@phoronomicstudios.com">hello@phoronomicstudios.com</a></dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Creed -->
+      <section class="creed block dark" aria-label="Studio principle">
+        <div class="shell">
+          <p class="eyebrow label"><span lang="el">φορά</span> · a carrying — <span lang="el">νόμος</span> · the law</p>
+          <blockquote>The Greeks gave motion a <b>law</b> before they could explain it. You don’t have to see the whole road to be carried down it. You have to <b>start.</b></blockquote>
+          <cite class="label">Omari — Phoronomic Studios</cite>
+        </div>
+      </section>
+
       <!-- Experience -->
       <section class="experience block dark section" id="experience" aria-labelledby="experience-title">
         <div class="shell">
-          <p class="eyebrow">06 / Experience</p>
+          <p class="eyebrow">08 / Experience</p>
           <h2 id="experience-title" class="big">Where I’ve <em>learned.</em></h2>
           <ol class="timeline" reversed>
             <li>
@@ -425,7 +521,7 @@
       <section class="open-source block blue section" aria-labelledby="open-source-title">
         <div class="shell open-source-inner">
           <div>
-            <p class="eyebrow">07 / Open source</p>
+            <p class="eyebrow">09 / Open source</p>
             <h2 id="open-source-title" class="big">The work <em>in public.</em></h2>
           </div>
           <div>
@@ -438,46 +534,41 @@
       <!-- FAQ -->
       <section class="faq block section" id="faq" aria-labelledby="faq-title">
         <div class="shell">
-          <p class="eyebrow">Questions</p>
-          <h2 id="faq-title" class="big">Things people <em>ask first.</em></h2>
+          <p class="eyebrow">10 / Questions</p>
+          <h2 id="faq-title" class="big">Studio <em>questions.</em></h2>
           <div class="faq-list">
             <details>
               <summary>What actually happens in an AI workshop?</summary>
               <p>You fill in a short intake questionnaire first, so the day is built on your real work instead of a generic deck. Then it’s hands-on: live exercises on non-sensitive sample data, written security boundaries, and role-based templates you keep. Everyone leaves with an action plan and a scorecard we check again at thirty days.</p>
             </details>
             <details>
-              <summary>Are the coaching prices per session or per month?</summary>
-              <p>Per month. Each tier is a program: a set number of sessions, a written plan, and me on the other end of the phone in between.</p>
-            </details>
-            <details>
-              <summary>Do you come to me, or do I come to you?</summary>
-              <p>I come to you. Coaching happens at your park, field or gym anywhere across the Bay Area. Tech work is in your home. Web and content work can be fully remote.</p>
-            </details>
-            <details>
-              <summary>What size TV can you mount?</summary>
-              <p>65 inches and under, for now. Above that I’d need a second pair of hands, and I’d rather tell you that up front than drop your television.</p>
+              <summary>Why is the kids and middle-school workshop free?</summary>
+              <p>Because a fourteen-year-old should not need a budget to find out what these tools do. It’s sponsor-funded with limited slots, so ask and I’ll tell you honestly whether there’s room this term.</p>
             </details>
             <details>
               <summary>Why is there no price on content creation?</summary>
               <p>Scope drives that number more than anything else, so a figure on a page would be a guess dressed up as a quote. Tell me the deliverable and you’ll get a real number the same day.</p>
             </details>
             <details>
-              <summary>How fast do you answer?</summary>
-              <p>Same day, most days. There’s no queue and no dispatcher, so the person reading your message is the person who shows up.</p>
+              <summary>Do I have to run the website myself?</summary>
+              <p>Only if you want to. The $1,000 build is handed over for you to run. The care plan, or a fully managed build up to $5,000, means you send the words and I put them up.</p>
+            </details>
+            <details>
+              <summary>Why three companies?</summary>
+              <p>Because building software, fixing the tech in your house and coaching an athlete are different jobs with different prices. Each has its own page so you only read what applies to you. It’s still one person behind all three.</p>
             </details>
           </div>
         </div>
       </section>
-
       <!-- Contact -->
       <section class="contact block hot section air" id="contact" aria-labelledby="contact-title">
         <div class="shell">
-          <p class="eyebrow">08 / Let’s make something useful</p>
+          <p class="eyebrow">11 / Work with the studio</p>
           <h2 id="contact-title" class="big">Let’s put it <em>in motion.</em></h2>
           <div class="split even">
             <div>
-              <p class="lede">Tell me what you’re trying to move: a business, a body, a living room that stopped cooperating, or a website that should have shipped last year.</p>
-              <form class="brief" id="brief" action="mailto:hello@phoronomicstudios.com" method="post" enctype="text/plain">
+              <p class="lede">Tell me what you’re building: a website that should have shipped last year, an app idea, a content plan, or a team that needs to learn AI properly.</p>
+              <form class="brief" id="brief" data-company="Phoronomic Studios" action="mailto:hello@phoronomicstudios.com" method="post" enctype="text/plain">
                 <div class="frow">
                   <div class="field"><label class="label" for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required /></div>
                   <div class="field">
@@ -485,10 +576,7 @@
                     <select id="f-topic" name="topic">
                       <option>A website or app</option>
                       <option>An AI workshop</option>
-                      <option>In-home tech help</option>
-                      <option>Coaching</option>
                       <option>Content creation</option>
-                      <option>A strategy call</option>
                       <option>Something else</option>
                     </select>
                   </div>
@@ -507,7 +595,7 @@
               <div><dt class="label">Email</dt><dd><a href="mailto:hello@phoronomicstudios.com">hello@phoronomicstudios.com</a></dd></div>
               <div><dt class="label">Code</dt><dd><a href="https://github.com/marcompsci">github.com/marcompsci</a></dd></div>
               <div><dt class="label">Studio</dt><dd>Phoronomic Studios<br />San Francisco, CA</dd></div>
-              <div><dt class="label">Coverage</dt><dd>On site across the Bay Area. Remote for web and content anywhere.</dd></div>
+              <div><dt class="label">Need tech help or a coach?</dt><dd><a href="/phora-solutions/#contact">Phora Solutions</a> · <a href="/p99-training/#contact">P99 Training</a></dd></div>
               <div><dt class="label">Response</dt><dd>Same day, most days</dd></div>
             </dl>
           </div>
@@ -519,20 +607,25 @@
     <footer>
       <div class="shell">
         <p class="mega" aria-hidden="true">Phoronomic<br /><em>Studios</em></p>
+        <ul class="footer-family label" aria-label="Companies">
+          <li><a href="/" style="--co: var(--orange)"><span class="sw-dot" aria-hidden="true"></span>Phoronomic Studios</a></li>
+          <li><a href="/phora-solutions/" style="--co: var(--portal)"><span class="sw-dot" aria-hidden="true"></span>Phora Solutions</a></li>
+          <li><a href="/p99-training/" style="--co: var(--p99-gold)"><span class="sw-dot" aria-hidden="true"></span>P99 Training</a></li>
+        </ul>
         <ul class="foot-links label">
           <li><a href="https://github.com/marcompsci">GitHub — @marcompsci</a></li>
-          <li><a href="mailto:hello@phoronomicstudios.com">Email the studio</a></li>
+          <li><a href="mailto:hello@phoronomicstudios.com">Email</a></li>
           <li><a href="#top">Back to top <span aria-hidden="true">↑</span></a></li>
         </ul>
         <div class="foot-row label">
           <p>© 2026 Phoronomic Studios · San Francisco</p>
-          <p>Designed &amp; built by Omari Bell</p>
+          <p>One founder · three companies · built by Omari Bell</p>
         </div>
       </div>
     </footer>
 
     <p class="toast" id="toast" role="status" aria-live="polite"></p>
 
-    <script src="script.js" defer></script>
+    <script src="/script.js" defer></script>
   </body>
 </html>

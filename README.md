@@ -6,17 +6,22 @@ Live at [phoronomicstudios.com](https://phoronomicstudios.com).
 
 ## Structure
 
-- `index.html` — the single-page site (hero, about, work, capabilities, experience, open source, contact)
-- `styles.css` — the full stylesheet; design tokens live in `:root`
-- `404.html` — not-found page served by GitHub Pages
-- `favicon.svg`, `CNAME`
+One founder, three companies:
 
-No build step and no JavaScript. Edit, commit, push to `main`.
+- `index.html` — **Phoronomic Studios** (the parent): websites & apps, games, content, AI workshops, plus the three-company directory
+- `phora-solutions/index.html` — **Phora Solutions**: in-home tech, Geek Squad comparison, plans, strategy calls
+- `p99-training/index.html` — **P99 Training**: coaching sessions by sport, market comparisons, monthly programs, remote coaching
+- `styles.css` — one stylesheet; each company themes itself with a body class (`theme-studios`, `theme-solutions`, `theme-p99`)
+- `script.js` — enhancements only (picker, sport tabs, reveals, form → email); every page works without it
+- `404.html`, `favicon.svg`, `CNAME`
+
+No build step. Edit, commit, push to `main`. Use root-relative paths (`/styles.css`) so the company pages resolve.
 
 ## Design rules
 
 - Brand name is always **Phoronomic Studios**.
-- Cream grounds, warm near-black (`--ink`) sections, blue (`--blue`) for actions, orange (`--orange`) as the only accent.
+- Phoronomic Studios: cream grounds, warm near-black sections, blue for actions, orange as the accent.
+- Phora Solutions: void ground, portal blue. P99 Training: forest green (`#0F3D28`) and gold (`#F4B63F`).
 - Anton for uppercase display headings, one Instrument Serif italic phrase per heading, Chivo for body, Chivo Mono for labels and navigation.
 - Hairline rules and grids — no rounded cards or pills. Body copy stays under ~36em wide.
 - Orange text only on dark grounds (it fails contrast on cream); on cream the accent is an orange underline.

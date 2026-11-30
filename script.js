@@ -66,14 +66,14 @@
     a.addEventListener('click', function () { setTopic(a.getAttribute('data-topic')); });
   });
 
-  /* ---------- "What do you need?" picker ---------- */
+  /* ---------- "What do you need?" picker — routes to the right company ---------- */
   var answers = {
-    web:     { target: '#svc-web',     topic: 'A website or app',  text: 'Websites start at $1,000, and I can run it for you after launch.' },
-    ai:      { target: '#svc-ai',      topic: 'An AI workshop',    text: 'AI workshops start at $250 per educator, with full team days on site.' },
-    tech:    { target: '#svc-tech',    topic: 'In-home tech help', text: 'I come to you, 8am to 8pm. TV mounting starts at $100.' },
-    coach:   { target: '#ladder',      topic: 'Coaching',          text: 'Coaching runs on a four-step ladder, starting at $225 a month.' },
-    content: { target: '#svc-content', topic: 'Content creation',  text: 'Content is quoted per project. Send the deliverable and get a number the same day.' },
-    call:    { target: '#calls',       topic: 'A strategy call',   text: 'A single 60-minute call is $200, with a written summary the same day.' }
+    web:     { door: 'studios',   target: '#web-prices',             topic: 'A website or app', go: 'See website prices',  text: 'That’s Phoronomic Studios. Websites start at $1,000, and I can run it for you after launch.' },
+    ai:      { door: 'studios',   target: '#ai-prices',              topic: 'An AI workshop',   go: 'See all eight prices', text: 'That’s Phoronomic Studios. AI workshops start at $250 per educator, up to full corporate days.' },
+    content: { door: 'studios',   target: '#svc-content',            topic: 'Content creation', go: 'Jump to it',          text: 'That’s Phoronomic Studios. Content is quoted per project, with a real number the same day.' },
+    tech:    { door: 'solutions', target: '/phora-solutions/',        go: 'Enter Phora Solutions', text: 'That’s Phora Solutions. I come to you, 8am to 8pm, and TV mounting starts at $100.' },
+    call:    { door: 'solutions', target: '/phora-solutions/#calls',  go: 'See the call tiers',    text: 'That’s Phora Solutions. A 60-minute strategy call is $200, with a written summary the same day.' },
+    coach:   { door: 'p99',       target: '/p99-training/',           go: 'Enter P99 Training',    text: 'That’s P99 Training. Sessions start at $65, monthly programs at $225.' }
   };
   var chips = $$('.chip'), answerEl = $('#pickerAnswer');
   chips.forEach(function (chip) {
@@ -81,27 +81,49 @@
       var key = chip.getAttribute('data-pick'), a = answers[key];
       var wasOn = chip.getAttribute('aria-pressed') === 'true';
       chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
-      $$('.svc').forEach(function (s) { s.classList.remove('is-picked'); });
-      if (wasOn || !a) { answerEl.textContent = 'Pick one and I’ll point you to the right place.'; return; }
+      $$('.svc, .door').forEach(function (s) { s.classList.remove('is-picked'); });
+      if (wasOn || !a) { answerEl.textContent = 'Pick one and I’ll point you through the right door.'; return; }
 
       chip.setAttribute('aria-pressed', 'true');
-      var card = $('.svc[data-svc="' + key + '"]');
-      if (card) card.classList.add('is-picked');
-      setTopic(a.topic);
+      var door = $('.door[data-door="' + a.door + '"]');
+      if (door) door.classList.add('is-picked');
+      if (a.topic) setTopic(a.topic);
       answerEl.innerHTML = '';
       answerEl.appendChild(document.createTextNode(a.text + ' '));
       var go = document.createElement('a');
       go.href = a.target;
-      go.textContent = key === 'coach' ? 'See the ladder' : key === 'call' ? 'See the call tiers' : 'Jump to it';
+      go.textContent = a.go;
       answerEl.appendChild(go);
-      answerEl.appendChild(document.createTextNode(' · '));
-      var ask = document.createElement('a');
-      ask.href = '#contact';
-      ask.textContent = 'Ask me';
-      ask.addEventListener('click', function () { setTopic(a.topic); });
-      answerEl.appendChild(ask);
     });
   });
+
+  /* ---------- Sport tabs (P99) ---------- */
+  var tablist = $('[role="tablist"]');
+  if (tablist) {
+    var tabs = $$('[role="tab"]', tablist);
+    var select = function (tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(t.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    tabs.forEach(function (t, i) {
+      t.addEventListener('click', function () { select(t); });
+      t.addEventListener('keydown', function (e) {
+        var n = null;
+        if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+        if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (e.key === 'Home') n = tabs[0];
+        if (e.key === 'End') n = tabs[tabs.length - 1];
+        if (n) { e.preventDefault(); select(n, true); }
+      });
+    });
+    select(tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0] || tabs[0]);
+  }
 
   /* ---------- Contact form → email ---------- */
   var form = $('#brief');
@@ -110,7 +132,8 @@
       if (!form.checkValidity()) return;
       e.preventDefault();
       var v = function (id) { var el = $(id); return el ? el.value.trim() : ''; };
-      var subject = v('#f-topic') + ' — from ' + v('#f-name');
+      var co = form.getAttribute('data-company');
+      var subject = (co ? '[' + co + '] ' : '') + v('#f-topic') + ' — from ' + v('#f-name');
       var body = v('#f-msg') + '\n\n' + v('#f-name') + (v('#f-where') ? '\n' + v('#f-where') : '');
       window.location.href = 'mailto:hello@phoronomicstudios.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
@@ -132,7 +155,8 @@
   if (reduce) return; // everything below is motion
 
   /* ---------- Reveal on scroll ---------- */
-  var revealTargets = $$('.section-heading, .picker, .svc, .ladder, .tiers > li, .project, .capability-grid article, .timeline li, .faq-list, .creed blockquote, .stats li, .rail');
+  var revealTargets = $$('.section-heading, .picker, .svc, .door, .ladder, .tiers > li, .plans > li, .mini-grid li, .cmp, .bands, .range, .ticket, .project, .capability-grid article, .timeline li, .faq-list, .creed blockquote, .stats li, .rail');
+  revealTargets = revealTargets.filter(function (el) { return !el.closest('[role="tabpanel"]'); });
   revealTargets.forEach(function (el) {
     el.classList.add('rv');
     var sibs = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;

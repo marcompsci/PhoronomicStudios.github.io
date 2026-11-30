@@ -41,6 +41,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="progress" id="progress" aria-hidden="true"></div>
 
+    <aside class="book-bar" aria-label="Booking calendar"><p><span class="live-dot" aria-hidden="true"></span><b>Now booking</b> <span data-book-months>new clients</span><span class="bb-extra"> · Same-day replies, most days</span></p><a href="#contact">Claim a start date <span aria-hidden="true">→</span></a></aside>
     <header class="site-header">
       <nav class="switcher" aria-label="Companies">
         <ul>
@@ -57,7 +58,7 @@
             <li><a href="#services">Services</a></li>
             <li><a href="#work">Work</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a class="nav-cta" href="#contact">Book now</a></li>
           </ul>
         </nav>
       </div>
@@ -70,13 +71,14 @@
           <p class="eyebrow reveal">Phoronomic Studios · San Francisco · Est. by Omari Bell</p>
           <div class="hero-grid">
             <div class="hero-copy">
-              <h1 id="hero-title" class="reveal reveal-2">Tools for the<br /><em>way people move.</em></h1>
-              <p class="lede reveal reveal-2">I’m Omari Bell, a self-taught engineer and founder building accessible, human-centered tools for the people technology often designs around.</p>
-              <p class="reveal reveal-3">Twenty-seven years in Fresno, then one move north. Everything since has been Phoronomic Studios.</p>
+              <h1 id="hero-title" class="reveal reveal-2">Stop sitting<br /><em>on the idea.</em></h1>
+              <p class="lede reveal reveal-2">The website, the app, the AI training, the content: whatever you’ve been putting off, the studio builds it with you. I’m Omari Bell, and the person you email is the person who does the work.</p>
+              <p class="reveal reveal-3">Every price is on this page. No discovery fee, no hourly meter, and a real reply the same day, most days.</p>
               <div class="btnrow reveal reveal-3">
-                <a class="btn" href="#companies">Pick a company <span aria-hidden="true">↓</span></a>
-                <a class="btn btn-ghost" href="#work"><span class="avail-dot" aria-hidden="true"></span>See the work</a>
+                <a class="btn" href="#contact">Claim a start date <span aria-hidden="true">→</span></a>
+                <a class="btn btn-ghost" href="#companies"><span class="avail-dot" aria-hidden="true"></span>Pick a company</a>
               </div>
+              <ul class="trust"><li>Ex–Geek Squad home agent</li><li>Ex–Apple Product Specialist</li><li>7 studio builds on GitHub</li><li>Prices published up front</li></ul>
             </div>
             <div class="shot reveal reveal-3" id="toy" aria-hidden="true">
               <div class="tilt"></div>
@@ -177,6 +179,20 @@
           <li><b>05</b><span class="label">Languages spoken</span></li>
           <li><b>06</b><span class="label">Years making content</span></li>
         </ul>
+      </section>
+
+      <!-- Why now -->
+      <section class="shift block dark section" aria-labelledby="shift-title">
+        <div class="shell">
+          <p class="eyebrow">Why now</p>
+          <h2 id="shift-title" class="big">Stuck or <em>shipped.</em></h2>
+          <ul class="shift-list">
+            <li><p class="was"><span class="label">Right now</span>Your business lives in a DM thread and a link in your bio.</p><p class="now"><span class="label">After we start</span>A real site that explains you while you sleep.</p></li>
+            <li><p class="was"><span class="label">Right now</span>Your team is already pasting work into AI, with no rules about what goes in.</p><p class="now"><span class="label">After we start</span>Approved tools, written boundaries, workflows they run on Monday.</p></li>
+            <li><p class="was"><span class="label">Right now</span>The content you meant to post is still in your camera roll.</p><p class="now"><span class="label">After we start</span>Shot, cut and posted in the lanes you actually live in.</p></li>
+            <li><p class="was"><span class="label">Right now</span>The app idea has been “next year” for three years.</p><p class="now"><span class="label">After we start</span>In the hands of someone who ships his own.</p></li>
+          </ul>
+        </div>
       </section>
 
       <!-- Services -->
@@ -340,6 +356,18 @@
         </div>
       </section>
 
+      <!-- Booking band -->
+      <section class="cta-band block" aria-labelledby="cta1-title">
+        <div class="shell cta-inner">
+          <div>
+            <p class="label">The calendar</p>
+            <h2 id="cta1-title">Now booking <em data-book-months>new projects</em>.</h2>
+            <p>Start dates go in the order requests arrive. Send yours today and you get the earliest open date that fits.</p>
+          </div>
+          <a class="btn" href="#contact" data-topic="A website or app">Claim a start date <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
       <!-- Work -->
       <section class="work block tint section" id="work" aria-labelledby="work-title">
         <div class="shell">
@@ -439,6 +467,18 @@
         </div>
       </section>
 
+      <!-- Booking band -->
+      <section class="cta-band block" aria-labelledby="cta2-title">
+        <div class="shell cta-inner">
+          <div>
+            <p class="label">The calendar</p>
+            <h2 id="cta2-title">Room on the calendar <em>for yours.</em></h2>
+            <p>Seven builds in the studio and room on the calendar for yours. The sooner you write, the sooner it starts.</p>
+          </div>
+          <a class="btn" href="#contact" data-topic="A website or app">Start my build <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
       <!-- Capabilities -->
       <section class="capabilities block section" id="capabilities" aria-labelledby="capabilities-title">
         <div class="shell">
@@ -531,6 +571,25 @@
         </div>
       </section>
 
+      <!-- How booking works -->
+      <section class="steps-band block tint section" aria-labelledby="steps-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">How booking works</p>
+              <h2 id="steps-title" class="big">Two minutes <em>to start.</em></h2>
+            </div>
+            <p>No call to book a call. You write, I answer, we pick a date.</p>
+          </div>
+          <ol class="steps">
+            <li><span class="step-n" aria-hidden="true">01</span><h3>Send the form</h3><p>Two minutes. What you need, where you are, when you want to start.</p></li>
+            <li><span class="step-n" aria-hidden="true">02</span><h3>Get a real reply</h3><p>Same day, most days. You get questions, a price and the open start dates.</p></li>
+            <li><span class="step-n" aria-hidden="true">03</span><h3>Pick your date</h3><p>Choose from the months on the calendar. Your date is yours once you confirm.</p></li>
+            <li><span class="step-n" aria-hidden="true">04</span><h3>Watch it move</h3><p>Work starts on the day we set, and you see progress, not silence.</p></li>
+          </ol>
+        </div>
+      </section>
+
       <!-- FAQ -->
       <section class="faq block section" id="faq" aria-labelledby="faq-title">
         <div class="shell">
@@ -564,7 +623,7 @@
       <section class="contact block hot section air" id="contact" aria-labelledby="contact-title">
         <div class="shell">
           <p class="eyebrow">11 / Work with the studio</p>
-          <h2 id="contact-title" class="big">Let’s put it <em>in motion.</em></h2>
+          <h2 id="contact-title" class="big">Claim your <em>start date.</em></h2>
           <div class="split even">
             <div>
               <p class="lede">Tell me what you’re building: a website that should have shipped last year, an app idea, a content plan, or a team that needs to learn AI properly.</p>
@@ -581,9 +640,9 @@
                     </select>
                   </div>
                 </div>
-                <div class="field"><label class="label" for="f-where">Where you are <span class="opt">(optional)</span></label><input id="f-where" name="where" type="text" autocomplete="address-level2" /></div>
+                <div class="frow"><div class="field"><label class="label" for="f-where">Where you are <span class="opt">(optional)</span></label><input id="f-where" name="where" type="text" autocomplete="address-level2" /></div><div class="field"><label class="label" for="f-when">When do you want to start?</label><select id="f-when" name="start"><option data-m="0">As soon as possible</option><option data-m="1">Next month</option><option data-m="2">The month after</option><option>Just exploring for now</option></select></div></div>
                 <div class="field"><label class="label" for="f-msg">What you need</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
-                <button class="btn btn-ink" type="submit">Write the email <span aria-hidden="true">→</span></button>
+                <button class="btn btn-ink" type="submit">Request my start date <span aria-hidden="true">→</span></button>
                 <p class="form-note">This opens your email app with everything filled in, addressed to me. Nothing is stored on this page.</p>
               </form>
               <div class="mailrow">
@@ -601,7 +660,7 @@
           </div>
         </div>
       </section>
-      <a class="float-cta" id="floatCta" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
+      <a class="float-cta" id="floatCta" href="#contact">Claim a start date <span aria-hidden="true">→</span></a>
     </main>
 
     <footer>

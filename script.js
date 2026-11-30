@@ -134,12 +134,25 @@
       var v = function (id) { var el = $(id); return el ? el.value.trim() : ''; };
       var co = form.getAttribute('data-company');
       var subject = (co ? '[' + co + '] ' : '') + v('#f-topic') + ' — from ' + v('#f-name');
-      var body = v('#f-msg') + '\n\n' + v('#f-name') + (v('#f-where') ? '\n' + v('#f-where') : '');
+      var body = v('#f-msg') + '\n\n' + (v('#f-when') ? 'Start: ' + v('#f-when') + '\n' : '') + v('#f-name') + (v('#f-where') ? '\n' + v('#f-where') : '');
       window.location.href = 'mailto:hello@phoronomicstudios.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       say('Opening your email app');
     });
   }
+
+  /* ---------- Booking calendar: the next open months, rolled forward from today ---------- */
+  (function () {
+    var now = new Date(), start = now.getDate() > 20 ? 1 : 0, names = [];
+    for (var i = 0; i < 3; i++) {
+      names.push(new Date(now.getFullYear(), now.getMonth() + start + i, 1).toLocaleString('en-US', { month: 'long' }));
+    }
+    $$('[data-book-months]').forEach(function (el) { el.textContent = names[0] + ' & ' + names[1]; });
+    $$('#f-when option[data-m]').forEach(function (o) {
+      var m = +o.getAttribute('data-m');
+      o.textContent = m === 0 ? 'As soon as possible (' + names[0] + ')' : names[m];
+    });
+  })();
 
   /* ---------- Copy email ---------- */
   $$('[data-copy]').forEach(function (btn) {
@@ -155,7 +168,7 @@
   if (reduce) return; // everything below is motion
 
   /* ---------- Reveal on scroll ---------- */
-  var revealTargets = $$('.section-heading, .picker, .svc, .door, .ladder, .tiers > li, .plans > li, .mini-grid li, .cmp, .bands, .range, .ticket, .project, .capability-grid article, .timeline li, .faq-list, .creed blockquote, .stats li, .rail');
+  var revealTargets = $$('.section-heading, .picker, .svc, .door, .ladder, .tiers > li, .plans > li, .mini-grid li, .cmp, .bands, .range, .ticket, .project, .capability-grid article, .timeline li, .faq-list, .creed blockquote, .stats li, .rail, .shift-list li, .steps li, .cta-inner');
   revealTargets = revealTargets.filter(function (el) { return !el.closest('[role="tabpanel"]'); });
   revealTargets.forEach(function (el) {
     el.classList.add('rv');

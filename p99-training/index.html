@@ -37,6 +37,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="progress" id="progress" aria-hidden="true"></div>
 
+    <aside class="book-bar" aria-label="Booking calendar"><p><span class="live-dot" aria-hidden="true"></span><b>Now booking</b> <span data-book-months>new clients</span><span class="bb-extra"> · Same-day replies, most days</span></p><a href="#contact">Book a session <span aria-hidden="true">→</span></a></aside>
     <header class="site-header">
       <nav class="switcher" aria-label="Companies">
         <ul>
@@ -53,7 +54,7 @@
             <li><a href="#programs">Programs</a></li>
             <li><a href="#remote">Remote</a></li>
             <li><a href="#route">Route</a></li>
-            <li><a href="#contact">Book</a></li>
+            <li><a class="nav-cta" href="#contact">Book now</a></li>
           </ul>
         </nav>
       </div>
@@ -70,9 +71,10 @@
               <p class="lede reveal reveal-2">Personal training, soccer and skateboarding with Coach Omari. Sessions from $65, monthly programs from $225, and a price comparison for every sport so you know exactly where I sit.</p>
               <p class="reveal reveal-3">California State Route 99 runs up the middle of the state, from Bakersfield through Fresno to Sacramento. I grew up in Fresno, right on the 99, and now I’m based in San Francisco. That road is the promise: Bay Area or Central Valley, P99 comes to you.</p>
               <div class="btnrow reveal reveal-3">
-                <a class="btn" href="#sessions">See session prices <span aria-hidden="true">↓</span></a>
-                <a class="btn btn-ghost" href="#contact" data-topic="A coaching session">Book a session</a>
+                <a class="btn" href="#contact" data-topic="A coaching session">Claim a session <span aria-hidden="true">→</span></a>
+                <a class="btn btn-ghost" href="#sessions">See session prices</a>
               </div>
+              <ul class="trust"><li>Sessions from $65</li><li>Programs from $225/mo</li><li>Bay Area to the Central Valley</li><li>Same-day reply, most days</li></ul>
               <p class="parent-note">The P stands for <a href="/">Phoronomics</a> — the science of motion</p>
             </div>
             <div class="road-wrap reveal reveal-3"><span class="road" aria-hidden="true"></span><svg class="shield" viewBox="0 0 200 220" role="img" aria-label="Route 99 shield"><path class="sh-body" d="M20 30 Q20 12 38 12 H162 Q180 12 180 30 V120 Q180 176 100 210 Q20 176 20 120 Z"/><text class="sh-top" x="100" y="46" text-anchor="middle">P99 · TRAINING</text><text class="sh-text" x="100" y="150" text-anchor="middle">99</text></svg></div>
@@ -87,6 +89,20 @@
           <p class="marquee-row" aria-hidden="true"><span>San Francisco / Bay Area</span><i>✦</i><span>Sacramento</span><i>✦</i><span>Elk Grove</span><i>✦</i><span>Lodi</span><i>✦</i><span>Stockton</span><i>✦</i><span>Modesto</span><i>✦</i><span>Turlock</span><i>✦</i><span>Merced</span><i>✦</i><span>Madera</span><i>✦</i><span>Fresno</span><i>✦</i><span>Bakersfield</span><i>✦</i></p>
         </div>
         <button class="marquee-toggle" type="button" id="marqueeToggle" aria-pressed="false">Pause<span class="visually-hidden"> scrolling ticker</span></button>
+      </section>
+
+      <!-- Why now -->
+      <section class="shift block p99-light section" aria-labelledby="shift-title">
+        <div class="shell">
+          <p class="eyebrow">Why now</p>
+          <h2 id="shift-title" class="big">Same body. <em>Different month.</em></h2>
+          <ul class="shift-list">
+            <li><p class="was"><span class="label">Right now</span>You train when you remember, and you can’t tell if it’s working.</p><p class="now"><span class="label">After we start</span>A plan on the calendar and a coach watching the reps.</p></li>
+            <li><p class="was"><span class="label">Right now</span>Your kid’s first touch hasn’t changed since last season.</p><p class="now"><span class="label">After we start</span>A position plan and a reason for every drill.</p></li>
+            <li><p class="was"><span class="label">Right now</span>The board has been in the closet since the last fall.</p><p class="now"><span class="label">After we start</span>Rolling again, with the basics rebuilt in the right order.</p></li>
+            <li><p class="was"><span class="label">Right now</span>Motivation comes and goes with the week.</p><p class="now"><span class="label">After we start</span>A session that shows up whether you feel like it or not.</p></li>
+          </ul>
+        </div>
       </section>
 
       <!-- Sessions -->
@@ -307,6 +323,18 @@
         </div>
       </section>
 
+      <!-- Booking band -->
+      <section class="cta-band block" aria-labelledby="cta1-title">
+        <div class="shell cta-inner">
+          <div>
+            <p class="label">The calendar</p>
+            <h2 id="cta1-title">Now booking <em data-book-months>sessions</em>.</h2>
+            <p>Session times go in the order requests arrive. Tell me the sport and your level and you get the earliest slot that fits.</p>
+          </div>
+          <a class="btn" href="#contact" data-topic="A coaching session">Claim a session <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
       <!-- Remote -->
       <section class="block p99-light section" id="remote" aria-labelledby="remote-title">
         <div class="shell">
@@ -383,6 +411,25 @@
         </div>
       </section>
 
+      <!-- How booking works -->
+      <section class="steps-band block p99 section" aria-labelledby="steps-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">How booking works</p>
+              <h2 id="steps-title" class="big">From message to <em>first rep.</em></h2>
+            </div>
+            <p>Tell me where you’re starting and I’ll tell you which tier fits before anything is booked.</p>
+          </div>
+          <ol class="steps">
+            <li><span class="step-n" aria-hidden="true">01</span><h3>Send the form</h3><p>Two minutes: sport, level, where you train, when you want to start.</p></li>
+            <li><span class="step-n" aria-hidden="true">02</span><h3>Get a real reply</h3><p>Same day, most days, with the tier that fits and the open session times.</p></li>
+            <li><span class="step-n" aria-hidden="true">03</span><h3>Pick your slot</h3><p>Choose a time on the calendar. Bay Area or Central Valley.</p></li>
+            <li><span class="step-n" aria-hidden="true">04</span><h3>First rep</h3><p>We start where you are and build the plan from there.</p></li>
+          </ol>
+        </div>
+      </section>
+
       <!-- FAQ -->
       <section class="faq block p99-light section" id="faq" aria-labelledby="faq-title">
         <div class="shell">
@@ -434,9 +481,9 @@
                     </select>
                   </div>
                 </div>
-                <div class="field"><label class="label" for="f-where">Where you are <span class="opt">(optional)</span></label><input id="f-where" name="where" type="text" autocomplete="address-level2" /></div>
+                <div class="frow"><div class="field"><label class="label" for="f-where">Where you are <span class="opt">(optional)</span></label><input id="f-where" name="where" type="text" autocomplete="address-level2" /></div><div class="field"><label class="label" for="f-when">When do you want to start?</label><select id="f-when" name="start"><option data-m="0">As soon as possible</option><option data-m="1">Next month</option><option data-m="2">The month after</option><option>Just exploring for now</option></select></div></div>
                 <div class="field"><label class="label" for="f-msg">What you need</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
-                <button class="btn btn-ink" type="submit">Write the email <span aria-hidden="true">→</span></button>
+                <button class="btn btn-ink" type="submit">Request my first session <span aria-hidden="true">→</span></button>
                 <p class="form-note">This opens your email app with everything filled in, addressed to me. Nothing is stored on this page.</p>
               </form>
               <div class="mailrow">

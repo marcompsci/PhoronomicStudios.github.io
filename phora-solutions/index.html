@@ -25,6 +25,7 @@
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="progress" id="progress" aria-hidden="true"></div>
 
+    <aside class="book-bar" aria-label="Booking calendar"><p><span class="live-dot" aria-hidden="true"></span><b>Now booking</b> <span data-book-months>new clients</span><span class="bb-extra"> · Same-day replies, most days</span></p><a href="#contact">Book a visit <span aria-hidden="true">→</span></a></aside>
     <header class="site-header">
       <nav class="switcher" aria-label="Companies">
         <ul>
@@ -41,7 +42,7 @@
             <li><a href="#prices">Prices</a></li>
             <li><a href="#plans">Plans</a></li>
             <li><a href="#calls">Calls</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a class="nav-cta" href="#contact">Book now</a></li>
           </ul>
         </nav>
       </div>
@@ -61,6 +62,7 @@
                 <a class="btn" href="#contact" data-topic="In-home tech help">Book a visit <span aria-hidden="true">→</span></a>
                 <a class="btn btn-ghost" href="#compare">Compare prices</a>
               </div>
+              <ul class="trust"><li>Former Geek Squad home agent</li><li>TV mounting $100, not $249.99</li><li>Bay Area · 8am–8pm</li><li>Same-day reply, most days</li></ul>
               <p class="parent-note">A <a href="/">Phoronomic Studios</a> company</p>
             </div>
             <div class="reveal reveal-3">
@@ -88,6 +90,20 @@
           <p class="marquee-row" aria-hidden="true"><span>No dispatch queue</span><i>✦</i><span>Mobile 8am–8pm</span><i>✦</i><span>TV mounting from $100</span><i>✦</i><span>Any PC service $60</span><i>✦</i><span>Wi-Fi</span><i>✦</i><span>Home theatre</span><i>✦</i><span>On-call plan</span><i>✦</i><span>Strategy calls</span><i>✦</i></p>
         </div>
         <button class="marquee-toggle" type="button" id="marqueeToggle" aria-pressed="false">Pause<span class="visually-hidden"> scrolling ticker</span></button>
+      </section>
+
+      <!-- Why now -->
+      <section class="shift block sol-panel section" aria-labelledby="shift-title">
+        <div class="shell">
+          <p class="eyebrow">Why now</p>
+          <h2 id="shift-title" class="big">Tonight it’s annoying. <em>Tomorrow it’s handled.</em></h2>
+          <ul class="shift-list">
+            <li><p class="was"><span class="label">Right now</span>The TV has been leaning against the wall since the move.</p><p class="now"><span class="label">After we start</span>Mounted level, set up, and the remote finally makes sense.</p></li>
+            <li><p class="was"><span class="label">Right now</span>The Wi-Fi gives up in the one room you work in.</p><p class="now"><span class="label">After we start</span>Coverage where you sit, and you know why it dropped.</p></li>
+            <li><p class="was"><span class="label">Right now</span>The computer takes three minutes to open an email.</p><p class="now"><span class="label">After we start</span>Fast again, or an honest answer about replacing it.</p></li>
+            <li><p class="was"><span class="label">Right now</span>You’ve waited on hold for a dispatch window.</p><p class="now"><span class="label">After we start</span>You reach one person, and that person shows up.</p></li>
+          </ul>
+        </div>
       </section>
 
       <!-- Compare -->
@@ -197,6 +213,18 @@
         </div>
       </section>
 
+      <!-- Booking band -->
+      <section class="cta-band block" aria-labelledby="cta1-title">
+        <div class="shell cta-inner">
+          <div>
+            <p class="label">The calendar</p>
+            <h2 id="cta1-title">Now booking <em data-book-months>visits</em>.</h2>
+            <p>Visit days go in the order requests arrive. Tell me what’s broken and you get the earliest open day.</p>
+          </div>
+          <a class="btn" href="#contact" data-topic="In-home tech help">Book a visit <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
       <!-- Strategy calls -->
       <section class="calls block sol-panel section" id="calls" aria-labelledby="calls-title">
         <div class="shell">
@@ -216,6 +244,25 @@
           </ul>
           <p class="src">Independent marketing and business consultants charge $75–$250 an hour, and a narrow monthly retainer runs $1,500–$5,000. The single calls sit inside that hourly band; the monthly and the sprint sit well under the retainer floor. Source: OuterBox, Marketing Consultant Cost 2026.</p>
           <div class="btnrow"><a class="btn" href="#contact" data-topic="A strategy call">Book a call <span aria-hidden="true">→</span></a></div>
+        </div>
+      </section>
+
+      <!-- How booking works -->
+      <section class="steps-band block sol section" aria-labelledby="steps-title">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">How booking works</p>
+              <h2 id="steps-title" class="big">Fixed in <em>four steps.</em></h2>
+            </div>
+            <p>No dispatch centre and no phone tree. One person from the first message to the last cable.</p>
+          </div>
+          <ol class="steps">
+            <li><span class="step-n" aria-hidden="true">01</span><h3>Tell me what’s broken</h3><p>Two minutes: the problem, where you are, when you want it fixed.</p></li>
+            <li><span class="step-n" aria-hidden="true">02</span><h3>Get a real reply</h3><p>Same day, most days, with a price and the open visit days.</p></li>
+            <li><span class="step-n" aria-hidden="true">03</span><h3>Pick your visit</h3><p>Any day on the calendar, 8am to 8pm.</p></li>
+            <li><span class="step-n" aria-hidden="true">04</span><h3>It’s handled</h3><p>Fixed, set up, and explained so it stays that way.</p></li>
+          </ol>
         </div>
       </section>
 
@@ -265,9 +312,9 @@
                     </select>
                   </div>
                 </div>
-                <div class="field"><label class="label" for="f-where">Where you are <span class="opt">(optional)</span></label><input id="f-where" name="where" type="text" autocomplete="address-level2" /></div>
+                <div class="frow"><div class="field"><label class="label" for="f-where">Where you are <span class="opt">(optional)</span></label><input id="f-where" name="where" type="text" autocomplete="address-level2" /></div><div class="field"><label class="label" for="f-when">When do you want to start?</label><select id="f-when" name="start"><option data-m="0">As soon as possible</option><option data-m="1">Next month</option><option data-m="2">The month after</option><option>Just exploring for now</option></select></div></div>
                 <div class="field"><label class="label" for="f-msg">What you need</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
-                <button class="btn btn-ink" type="submit">Write the email <span aria-hidden="true">→</span></button>
+                <button class="btn btn-ink" type="submit">Request a visit <span aria-hidden="true">→</span></button>
                 <p class="form-note">This opens your email app with everything filled in, addressed to me. Nothing is stored on this page.</p>
               </form>
               <div class="mailrow">
@@ -284,7 +331,7 @@
           </div>
         </div>
       </section>
-      <a class="float-cta" id="floatCta" href="#contact">Get a quote <span aria-hidden="true">→</span></a>
+      <a class="float-cta" id="floatCta" href="#contact">Book a visit <span aria-hidden="true">→</span></a>
     </main>
 
     <footer>
